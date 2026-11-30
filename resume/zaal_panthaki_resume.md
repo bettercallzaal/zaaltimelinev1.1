@@ -1,7 +1,7 @@
 # ZAAL PANTHAKI (BetterCallZaal)
 **Backend Engineer | Web3 Builder | Automation Systems**
 
-**Email**: zaalp99@gmail.com | **LinkedIn**: linkedin.com/in/zaalp/ | **GitHub**: github.com/bettercallzaal  
+**Email**: info@thezao.com | **LinkedIn**: linkedin.com/in/zaalp/ | **GitHub**: github.com/bettercallzaal  
 **Portfolio**: thezao.com | **Location**: Remote Available
 
 ---

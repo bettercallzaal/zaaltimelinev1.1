@@ -30,7 +30,7 @@ Thank you for considering my application. I look forward to discussing how my ba
 
 Best regards,  
 Zaal Panthaki  
-zaalp99@gmail.com  
+info@thezao.com  
 linkedin.com/in/zaalp/  
 github.com/bettercallzaal
 
@@ -41,7 +41,7 @@ github.com/bettercallzaal
 # ZAAL PANTHAKI (BetterCallZaal)
 **Backend Software Engineer | DeFi Infrastructure | Production Automation**
 
-**Email**: zaalp99@gmail.com | **LinkedIn**: linkedin.com/in/zaalp/ | **GitHub**: github.com/bettercallzaal  
+**Email**: info@thezao.com | **LinkedIn**: linkedin.com/in/zaalp/ | **GitHub**: github.com/bettercallzaal  
 **Portfolio**: thezao.com | **Location**: Remote Available
 
 ---

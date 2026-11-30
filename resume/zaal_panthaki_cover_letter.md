@@ -28,7 +28,7 @@ Thank you for considering my application. I look forward to discussing how my ba
 
 Best regards,  
 Zaal Panthaki  
-zaalp99@gmail.com  
+info@thezao.com  
 linkedin.com/in/zaalp/  
 github.com/bettercallzaal
 

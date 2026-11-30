@@ -465,7 +465,7 @@ eliza1, Agent2, LangChain, workflow automation systems, governance automation
 
 ## 📞 **Contact Information**
 
-**Email:** zaalp99@gmail.com  
+**Email:** info@thezao.com  
 **LinkedIn:** linkedin.com/in/zaalp  
 **GitHub:** github.com/bettercallzaal  
 **Portfolio:** Live demos available  

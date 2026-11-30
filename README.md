@@ -289,7 +289,7 @@ Community members holding $ZAO may propose additions or corrections. See `timeli
 ## Contact
 
 **Zaal Panthaki (BetterCallZaal)**
-- Email: zaalp99@gmail.com
+- Email: info@thezao.com
 - Twitter/X: [@bettercallzaal](https://x.com/bettercallzaal)
 - Farcaster: [@zaal](https://warpcast.com/zaal)
 - LinkedIn: [linkedin.com/in/zaalp](https://linkedin.com/in/zaalp)

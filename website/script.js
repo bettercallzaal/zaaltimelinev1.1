@@ -333,7 +333,7 @@ document.addEventListener('DOMContentLoaded', function() {
     Available for consulting:
     🐙 GitHub: https://github.com/bettercallzaal
     💼 LinkedIn: https://linkedin.com/in/zaalp/
-    📧 Email: zaalp99@gmail.com
+    📧 Email: info@thezao.com
     🌐 Live Systems: thezao.com, wavewarz.com
     
     Ready to build the future of Web3! 🚀
